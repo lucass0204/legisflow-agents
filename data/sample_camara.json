@@ -1,0 +1,36 @@
+[
+  {
+    "source_slug": "camara_proposicoes_api",
+    "external_id": "CAMARA-PL-4821-2026",
+    "title": "PL 4821/2026 — Rotulagem nutricional frontal em embalagens digitais",
+    "document_type": "Projeto de Lei",
+    "organ": "Câmara dos Deputados / CDC",
+    "published_at": "2026-12-06T12:54:00Z",
+    "collected_at": "2026-12-06T13:11:00Z",
+    "source_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2489120",
+    "body_text": "Altera a Lei nº 8.078/1990 para tornar obrigatória a exibição padronizada da tabela nutricional e dos alertas frontais de alto teor de açúcar adicionado, sódio e gordura saturada em plataformas de comércio eletrônico.",
+    "content_hash": "4672646091604cc4",
+    "sector_tags": [
+      "Alimentos",
+      "Legislativo"
+    ],
+    "needs_ocr": false
+  },
+  {
+    "source_slug": "camara_proposicoes_api",
+    "external_id": "CAMARA-PLP-194-2026",
+    "title": "PLP 194/2026 — Incentivos fiscais para pesquisa clínica nacional",
+    "document_type": "Projeto de Lei Complementar",
+    "organ": "Câmara dos Deputados / CFT",
+    "published_at": "2026-12-06T12:49:00Z",
+    "collected_at": "2026-12-06T13:11:00Z",
+    "source_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2489144",
+    "body_text": "Institui regime diferenciado de apuração tributária para insumos laboratoriais e equipamentos destinados a ensaios clínicos de fases I a III conduzidos por instituições públicas ou privadas credenciadas no país.",
+    "content_hash": "5a50937c4f89a24c",
+    "sector_tags": [
+      "Farma",
+      "Tributário"
+    ],
+    "needs_ocr": false
+  }
+]
